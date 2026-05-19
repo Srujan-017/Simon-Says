@@ -57,7 +57,6 @@ Add your screenshot here:
 ![Simon Says Game](screenshot.png)
 ```
 
-(Remove the backticks when adding to README)
 
 Example:
 
